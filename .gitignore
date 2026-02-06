@@ -1,0 +1,26 @@
+# Ignorer les fichiers temporaires et les fichiers de configuration
+*.swp
+*.swo
+*.bak
+*.tmp
+
+# Ignorer les fichiers de configuration spécifiques
+.DS_Store
+
+# Ignorer les fichiers de dépendances et les environnements virtuels
+node_modules/
+venv/
+.env
+
+# Ignorer les fichiers de build et les artefacts
+build/
+dist/
+*.pyc
+__pycache__/
+
+# Ignorer les fichiers de log
+*.log
+
+# Ignorer les fichiers de configuration de l'IDE
+.idea/
+.vscode/
